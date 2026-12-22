@@ -3,7 +3,7 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             int l=0;
             int r=0;
-            for(int j=0;j<i;j++) {
+            for(int j=0;j<i;j++){
                 l+=nums[j];
             }
             for(int j=i+1;j<nums.length;j++){
@@ -12,6 +12,7 @@ class Solution {
             if(l==r){
                 return i;
             }
+            
         }
         return -1;
     }
